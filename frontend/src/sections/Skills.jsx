@@ -5,10 +5,10 @@ const Skills = () => {
   const ref = useRef(null)
   const visible = useInView(ref, { once: true, margin: '-120px' })
   const groups = [
-    ['01', 'Languages', 'JavaScript, TypeScript, Python, Java, C, C++, SQL, HTML, CSS'],
-    ['02', 'Interface', 'React, Next.js, Vite, Tailwind CSS, Framer Motion, GSAP'],
-    ['03', 'Engineering', 'Node.js, Express.js, Socket.io, Prisma, MongoDB Atlas, PostgreSQL'],
-    ['04', 'Cloud & Tools', 'Git, GitHub, Docker, AWS S3, Mongoose, Axios, Recharts, PDF.js'],
+    ['01', 'Languages', 'JavaScript, Java, SQL, HTML, CSS'],
+    ['02', 'Interface', 'React, Vite, Tailwind CSS, Framer Motion, GSAP'],
+    ['03', 'Engineering', 'Node.js, Express.js, MongoDB Atlas, PostgreSQL'],
+    ['04', 'Cloud & Tools', 'Git, GitHub, Mongoose, Axios, Recharts, PDF.js'],
   ]
 
   return (
@@ -30,7 +30,7 @@ const Skills = () => {
         </div>
 
         <div className="mt-10 grid gap-3 md:grid-cols-3">
-          {[['AI / APIs', 'Google Gemini, Groq, Puter.js, OpenRouter, Pollinations.ai, Wandbox'], ['Databases', 'MongoDB Atlas, PostgreSQL, pgvector, Prisma, Mongoose'], ['Delivery', 'Git, GitHub, Docker, Vercel, Render, VS Code']].map(([title, copy]) => (
+          {[['AI / APIs', 'Google Gemini, Groq, OpenRouter'], ['Databases', 'MongoDB Atlas, PostgreSQL, pgvector, Mongoose'], ['Delivery', 'Git, GitHub, Vercel, Render, VS Code']].map(([title, copy]) => (
             <div key={title} className="rounded-2xl border border-[var(--line)] p-5"><h3 className="text-sm font-bold uppercase tracking-[.12em] text-[var(--violet)]">{title}</h3><p className="mt-3 text-sm leading-6 text-[var(--ink)] opacity-90">{copy}</p></div>
           ))}
         </div>
